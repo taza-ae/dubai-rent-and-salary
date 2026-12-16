@@ -1,0 +1,49 @@
+variant,kind,description,size,contracts,median_aed_year,change_vs_base_pct
+base,reasonable,"New contracts, one home, residential flats (the published figure)",studio,50175,44000,0.0
+base,reasonable,"New contracts, one home, residential flats (the published figure)",1br,99152,65000,0.0
+base,reasonable,"New contracts, one home, residential flats (the published figure)",2br,60859,90000,0.0
+base,reasonable,"New contracts, one home, residential flats (the published figure)",3br,12849,148000,0.0
+not_virtual_units,reasonable,Leave out contracts on 'virtual units',studio,49993,44000,0.0
+not_virtual_units,reasonable,Leave out contracts on 'virtual units',1br,96190,65000,0.0
+not_virtual_units,reasonable,Leave out contracts on 'virtual units',2br,59285,92000,2.2
+not_virtual_units,reasonable,Leave out contracts on 'virtual units',3br,12655,150000,1.4
+person_tenants,reasonable,"Only contracts whose tenant is a person, not a company or other body",studio,35736,43000,-2.3
+person_tenants,reasonable,"Only contracts whose tenant is a person, not a company or other body",1br,68641,64615,-0.6
+person_tenants,reasonable,"Only contracts whose tenant is a person, not a company or other body",2br,41505,89000,-1.1
+person_tenants,reasonable,"Only contracts whose tenant is a person, not a company or other body",3br,8098,143800,-2.8
+yearly_length,reasonable,Only contracts that run about one year (360 to 370 days),studio,46275,44000,0.0
+yearly_length,reasonable,Only contracts that run about one year (360 to 370 days),1br,91684,65000,0.0
+yearly_length,reasonable,Only contracts that run about one year (360 to 370 days),2br,54760,90000,0.0
+yearly_length,reasonable,Only contracts that run about one year (360 to 370 days),3br,11253,149000,0.7
+typical_floor_area,reasonable,Only flats whose floor area is between the 5th and 95th percentile for their size label,studio,45018,45000,2.3
+typical_floor_area,reasonable,Only flats whose floor area is between the 5th and 95th percentile for their size label,1br,86570,65500,0.8
+typical_floor_area,reasonable,Only flats whose floor area is between the 5th and 95th percentile for their size label,2br,53356,95000,5.6
+typical_floor_area,reasonable,Only flats whose floor area is between the 5th and 95th percentile for their size label,3br,11415,150000,1.4
+contract_id_once,reasonable,Each contract number counted once,studio,50106,44000,0.0
+contract_id_once,reasonable,Each contract number counted once,1br,99130,65000,0.0
+contract_id_once,reasonable,Each contract number counted once,2br,60831,90000,0.0
+contract_id_once,reasonable,Each contract number counted once,3br,12847,148000,0.0
+contract_amount,trap,Contract amount read as if it were the yearly rent (short and long contracts included),studio,50175,44000,0.0
+contract_amount,trap,Contract amount read as if it were the yearly rent (short and long contracts included),1br,99152,65000,0.0
+contract_amount,trap,Contract amount read as if it were the yearly rent (short and long contracts included),2br,60859,90000,0.0
+contract_amount,trap,Contract amount read as if it were the yearly rent (short and long contracts included),3br,12849,146500,-1.0
+first_half,period,Contracts starting December 2025 to May 2026,studio,20645,45000,2.3
+first_half,period,Contracts starting December 2025 to May 2026,1br,42122,65000,0.0
+first_half,period,Contracts starting December 2025 to May 2026,2br,26460,90000,0.0
+first_half,period,Contracts starting December 2025 to May 2026,3br,5485,141319,-4.5
+second_half,period,Contracts starting June to November 2026,studio,29530,43000,-2.3
+second_half,period,Contracts starting June to November 2026,1br,57030,65000,0.0
+second_half,period,Contracts starting June to November 2026,2br,34399,92000,2.2
+second_half,period,Contracts starting June to November 2026,3br,7364,150000,1.4
+with_renewals,other question,"New contracts and renewals together: what tenants paid, not what a newcomer pays",studio,103664,40000,-9.1
+with_renewals,other question,"New contracts and renewals together: what tenants paid, not what a newcomer pays",1br,230590,58000,-10.8
+with_renewals,other question,"New contracts and renewals together: what tenants paid, not what a newcomer pays",2br,181836,76401,-15.1
+with_renewals,other question,"New contracts and renewals together: what tenants paid, not what a newcomer pays",3br,37057,120000,-18.9
+renewals_only,other question,Renewals only,studio,53489,36750,-16.5
+renewals_only,other question,Renewals only,1br,131438,53662,-17.4
+renewals_only,other question,Renewals only,2br,120977,71000,-21.1
+renewals_only,other question,Renewals only,3br,24208,110000,-25.7
+any_number_of_homes,trap,"Contracts covering many homes kept, each line with the whole contract's amount",studio,53464,45000,2.3
+any_number_of_homes,trap,"Contracts covering many homes kept, each line with the whole contract's amount",1br,104020,65000,0.0
+any_number_of_homes,trap,"Contracts covering many homes kept, each line with the whole contract's amount",2br,63170,93000,3.3
+any_number_of_homes,trap,"Contracts covering many homes kept, each line with the whole contract's amount",3br,13600,150000,1.4

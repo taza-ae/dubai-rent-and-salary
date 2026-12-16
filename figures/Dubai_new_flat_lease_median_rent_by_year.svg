@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, sans-serif">
+<rect width="1200" height="600" fill="#ffffff"/>
+<text x="40" y="50" font-size="28" font-weight="700" fill="#202122">Median yearly rent of new flat leases in Dubai</text>
+<text x="40" y="82" font-size="18" fill="#54595d">Three 12-month periods; new leases, one home, residential flats; AED a year</text>
+<line x1="90" x2="1160" y1="490.0" y2="490.0" stroke="#dcdcdc"/>
+<text x="78" y="496.0" font-size="16" text-anchor="end" fill="#54595d">0</text>
+<line x1="90" x2="1160" y1="395.0" y2="395.0" stroke="#dcdcdc"/>
+<text x="78" y="401.0" font-size="16" text-anchor="end" fill="#54595d">40k</text>
+<line x1="90" x2="1160" y1="300.0" y2="300.0" stroke="#dcdcdc"/>
+<text x="78" y="306.0" font-size="16" text-anchor="end" fill="#54595d">80k</text>
+<line x1="90" x2="1160" y1="205.0" y2="205.0" stroke="#dcdcdc"/>
+<text x="78" y="211.0" font-size="16" text-anchor="end" fill="#54595d">120k</text>
+<line x1="90" x2="1160" y1="110.0" y2="110.0" stroke="#dcdcdc"/>
+<text x="78" y="116.0" font-size="16" text-anchor="end" fill="#54595d">160k</text>
+<path d="M135.8,490.0 V399.0 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#b8d4f5"/>
+<text x="163.8" y="387.0" font-size="15" text-anchor="middle" fill="#202122">40k</text>
+<path d="M195.8,490.0 V389.5 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#84b9f3"/>
+<text x="223.8" y="377.5" font-size="15" text-anchor="middle" fill="#202122">44k</text>
+<path d="M255.8,490.0 V389.5 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#1757ac"/>
+<text x="283.8" y="377.5" font-size="15" text-anchor="middle" fill="#202122">44k</text>
+<text x="223.8" y="520" font-size="19" font-weight="700" text-anchor="middle" fill="#202122">Studio</text>
+<path d="M403.2,490.0 V358.6 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#b8d4f5"/>
+<text x="431.2" y="346.6" font-size="15" text-anchor="middle" fill="#202122">57k</text>
+<path d="M463.2,490.0 V339.6 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#84b9f3"/>
+<text x="491.2" y="327.6" font-size="15" text-anchor="middle" fill="#202122">65k</text>
+<path d="M523.2,490.0 V339.6 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#1757ac"/>
+<text x="551.2" y="327.6" font-size="15" text-anchor="middle" fill="#202122">65k</text>
+<text x="491.2" y="520" font-size="19" font-weight="700" text-anchor="middle" fill="#202122">1 bedroom</text>
+<path d="M670.8,490.0 V304.0 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#b8d4f5"/>
+<text x="698.8" y="292.0" font-size="15" text-anchor="middle" fill="#202122">80k</text>
+<path d="M730.8,490.0 V280.2 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#84b9f3"/>
+<text x="758.8" y="268.2" font-size="15" text-anchor="middle" fill="#202122">90k</text>
+<path d="M790.8,490.0 V280.2 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#1757ac"/>
+<text x="818.8" y="268.2" font-size="15" text-anchor="middle" fill="#202122">90k</text>
+<text x="758.8" y="520" font-size="19" font-weight="700" text-anchor="middle" fill="#202122">2 bedrooms</text>
+<path d="M938.2,490.0 V185.2 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#b8d4f5"/>
+<text x="966.2" y="173.2" font-size="15" text-anchor="middle" fill="#202122">130k</text>
+<path d="M998.2,490.0 V137.8 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#84b9f3"/>
+<text x="1026.2" y="125.8" font-size="15" text-anchor="middle" fill="#202122">150k</text>
+<path d="M1058.2,490.0 V142.5 q0,-4 4,-4 h48 q4,0 4,4 V490.0 Z" fill="#1757ac"/>
+<text x="1086.2" y="130.5" font-size="15" text-anchor="middle" fill="#202122">148k</text>
+<text x="1026.2" y="520" font-size="19" font-weight="700" text-anchor="middle" fill="#202122">3 bedrooms</text>
+<rect x="90" y="548" width="22" height="16" rx="3" fill="#b8d4f5"/>
+<text x="120" y="562" font-size="16" fill="#54595d">Dec 2023 – Nov 2024</text>
+<rect x="320" y="548" width="22" height="16" rx="3" fill="#84b9f3"/>
+<text x="350" y="562" font-size="16" fill="#54595d">Dec 2024 – Nov 2025</text>
+<rect x="550" y="548" width="22" height="16" rx="3" fill="#1757ac"/>
+<text x="580" y="562" font-size="16" fill="#54595d">Dec 2025 – Nov 2026</text>
+<text x="1160" y="586" font-size="14" text-anchor="end" fill="#54595d">Data: Taza (taza.ae) from Dubai Land Department rent contracts · CC BY 4.0</text>
+</svg>

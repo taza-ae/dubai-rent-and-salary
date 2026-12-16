@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, sans-serif">
+<rect width="1200" height="620" fill="#ffffff"/>
+<text x="40" y="58" font-size="30" font-weight="700" fill="#14233a">Yearly rent of new flat leases in Dubai</text>
+<text x="40" y="92" font-size="19" fill="#5a6677">Registered contracts starting 1 Dec 2025 to 30 Nov 2026: new leases, one home, residential flats</text>
+<line x1="190.0" x2="190.0" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="190.0" y="564" font-size="16" text-anchor="middle" fill="#5a6677">0</text>
+<line x1="308.8" x2="308.8" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="308.8" y="564" font-size="16" text-anchor="middle" fill="#5a6677">50k</text>
+<line x1="427.5" x2="427.5" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="427.5" y="564" font-size="16" text-anchor="middle" fill="#5a6677">100k</text>
+<line x1="546.2" x2="546.2" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="546.2" y="564" font-size="16" text-anchor="middle" fill="#5a6677">150k</text>
+<line x1="665.0" x2="665.0" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="665.0" y="564" font-size="16" text-anchor="middle" fill="#5a6677">200k</text>
+<line x1="783.8" x2="783.8" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="783.8" y="564" font-size="16" text-anchor="middle" fill="#5a6677">250k</text>
+<line x1="902.5" x2="902.5" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="902.5" y="564" font-size="16" text-anchor="middle" fill="#5a6677">300k</text>
+<line x1="1021.2" x2="1021.2" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="1021.2" y="564" font-size="16" text-anchor="middle" fill="#5a6677">350k</text>
+<line x1="1140.0" x2="1140.0" y1="175" y2="540" stroke="#e2e7ee" stroke-width="1"/>
+<text x="1140.0" y="564" font-size="16" text-anchor="middle" fill="#5a6677">400k</text>
+<text x="1140" y="596" font-size="16" text-anchor="end" fill="#5a6677">AED a year</text>
+<text x="166" y="227.4" font-size="21" font-weight="700" text-anchor="end" fill="#14233a">Studio</text>
+<text x="166" y="251.4" font-size="15" text-anchor="end" fill="#5a6677">50,175 leases</text>
+<rect x="251.8" y="213.4" width="104.5" height="32" rx="4" fill="#cfe2fb"/>
+<rect x="278.9" y="213.4" width="33.6" height="32" rx="4" fill="#84b9f3"/>
+<rect x="292.0" y="205.4" width="5" height="48" rx="2" fill="#1757ac" stroke="#ffffff" stroke-width="2"/>
+<text x="294.5" y="197.4" font-size="18" font-weight="700" text-anchor="middle" fill="#14233a">44,000</text>
+<text x="166" y="316.1" font-size="21" font-weight="700" text-anchor="end" fill="#14233a">1 bedroom</text>
+<text x="166" y="340.1" font-size="15" text-anchor="end" fill="#5a6677">99,152 leases</text>
+<rect x="261.2" y="302.1" width="213.8" height="32" rx="4" fill="#cfe2fb"/>
+<rect x="313.3" y="302.1" width="65.7" height="32" rx="4" fill="#84b9f3"/>
+<rect x="341.9" y="294.1" width="5" height="48" rx="2" fill="#1757ac" stroke="#ffffff" stroke-width="2"/>
+<text x="344.4" y="286.1" font-size="18" font-weight="700" text-anchor="middle" fill="#14233a">65,000</text>
+<text x="166" y="404.9" font-size="21" font-weight="700" text-anchor="end" fill="#14233a">2 bedrooms</text>
+<text x="166" y="428.9" font-size="15" text-anchor="end" fill="#5a6677">60,859 leases</text>
+<rect x="282.6" y="390.9" width="401.4" height="32" rx="4" fill="#cfe2fb"/>
+<rect x="357.2" y="390.9" width="140.5" height="32" rx="4" fill="#84b9f3"/>
+<rect x="401.2" y="382.9" width="5" height="48" rx="2" fill="#1757ac" stroke="#ffffff" stroke-width="2"/>
+<text x="403.8" y="374.9" font-size="18" font-weight="700" text-anchor="middle" fill="#14233a">90,000</text>
+<text x="166" y="493.6" font-size="21" font-weight="700" text-anchor="end" fill="#14233a">3 bedrooms</text>
+<text x="166" y="517.6" font-size="15" text-anchor="end" fill="#5a6677">12,849 leases</text>
+<rect x="342.0" y="479.6" width="774.3" height="32" rx="4" fill="#cfe2fb"/>
+<rect x="452.2" y="479.6" width="259.2" height="32" rx="4" fill="#84b9f3"/>
+<rect x="539.0" y="471.6" width="5" height="48" rx="2" fill="#1757ac" stroke="#ffffff" stroke-width="2"/>
+<text x="541.5" y="463.6" font-size="18" font-weight="700" text-anchor="middle" fill="#14233a">148,000</text>
+<rect x="40" y="127" width="22" height="16" rx="2" fill="#cfe2fb"/>
+<text x="70" y="140" font-size="16" fill="#5a6677">middle 90%</text>
+<rect x="186" y="127" width="22" height="16" rx="2" fill="#84b9f3"/>
+<text x="216" y="140" font-size="16" fill="#5a6677">middle half</text>
+<rect x="341" y="127" width="5" height="16" rx="2" fill="#1757ac"/>
+<text x="354" y="140" font-size="16" fill="#5a6677">middle rent</text>
+<text x="40" y="596" font-size="15" fill="#5a6677">Data: Taza (taza.ae) from Dubai Land Department rent contracts</text>
+</svg>

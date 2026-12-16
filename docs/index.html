@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a monthly salary rents in Dubai: registered rents by home size · Taza</title>
+<meta name="description" content="Move one slider: see what share of last year's new registered Dubai flat leases a monthly salary covers, at the share of pay you choose. Dubai Land Department records, by Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-rent-and-salary/">
+<meta property="og:title" content="What a monthly salary rents in Dubai">
+<meta property="og:description" content="Registered rents of new flat leases by home size, against the pay and share you choose. Open data by Taza.">
+<meta property="og:image" content="https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/.github/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{
+  --bg:#f6f8fb; --card:#ffffff; --ink:#14233a; --ink2:#5a6677; --line:#e2e7ee;
+  --rent:#1757ac; --rent-soft:#cfe2fb; --rent-mid:#84b9f3; --budget:#f47230; --budget-ink:#b44a14;
+  --chip:#eef3fa; --focus:#1757ac;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f1622; --card:#172131; --ink:#eef2f7; --ink2:#a3afbf; --line:#2a3647;
+    --rent:#4a9af0; --rent-soft:#22395a; --rent-mid:#2f5f99; --budget:#e0661f; --budget-ink:#ffab7a;
+    --chip:#1f2c40; --focus:#8cc0ff; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--rent)}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+header .brand{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.2px;color:var(--ink);text-decoration:none;font-size:15px}
+header .brand span{color:var(--ink2);font-weight:500}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.12;margin:18px 0 10px;letter-spacing:-.4px}
+.lead{color:var(--ink2);margin:0 0 18px;font-size:17px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;margin:14px 0}
+.paylabel{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.paylabel label{font-weight:600}
+.pay{font-size:clamp(30px,8vw,44px);font-weight:750;letter-spacing:-.5px;font-variant-numeric:tabular-nums}
+.pay small{font-size:16px;font-weight:600;color:var(--ink2)}
+input[type=range]{width:100%;height:44px;margin:6px 0 2px;accent-color:var(--rent);background:transparent}
+.ticks{display:flex;justify-content:space-between;color:var(--ink2);font-size:13px}
+.shares{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.shares button{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.shares button[aria-pressed=true]{background:var(--rent);border-color:var(--rent);color:#fff;font-weight:650}
+.note{color:var(--ink2);font-size:14px;margin:6px 0 0}
+.budget{margin:14px 0 2px;font-size:17px}
+.budget b{font-variant-numeric:tabular-nums}
+.rows{margin-top:2px}
+.axis{position:relative;height:18px;margin-top:10px;color:var(--ink2);font-size:12px}
+.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.axis span:nth-child(1){left:0;transform:none}.axis span:nth-child(2){left:27.78%}.axis span:nth-child(3){left:55.56%}.axis span:nth-child(4){left:83.33%}
+.inline-fair{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--chip);font-size:15px}
+.row{padding:14px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.rowhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.rowhead h3{margin:0;font-size:17px}
+.rowhead .med{color:var(--ink2);font-size:14px;font-variant-numeric:tabular-nums}
+.say{margin:4px 0 8px;font-size:16px}
+.say b{font-variant-numeric:tabular-nums}
+svg.strip{display:block;width:100%;height:46px;overflow:visible}
+svg text{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;fill:var(--ink2)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--ink2);font-size:13px;margin:10px 0 0}
+.legend i{display:inline-block;width:18px;height:10px;border-radius:3px;vertical-align:-1px;margin-right:6px}
+.fair{border-left:4px solid var(--budget);background:var(--card)}
+.fair h2,.card h2{font-size:18px;margin:0 0 6px}
+.fair p,.card p{margin:6px 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.actions button,.actions a{font:inherit;font-size:15px;border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:10px;padding:9px 14px;min-height:42px;cursor:pointer;text-decoration:none}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--ink2);font-weight:600}
+details summary{cursor:pointer;font-weight:600}
+footer{color:var(--ink2);font-size:14px;margin-top:26px}
+.sr{position:absolute;left:-9999px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="https://taza.ae/">taza.ae <span>· open data</span></a></header>
+
+<h1>What a monthly salary rents in Dubai</h1>
+<p class="lead" id="answer">In the 12 months to 30 November 2026, the middle rent of a new one-bedroom flat lease registered with the Dubai Land Department was AED 65,000 a year. Move the slider to see how much of last year's market a salary covers, at the share of pay you choose.</p>
+
+<section class="card" aria-label="Calculator">
+  <div class="paylabel">
+    <label for="pay">Monthly pay, after any deductions</label>
+    <div class="pay" aria-live="polite"><span id="payOut">15,000</span> <small>AED a month</small></div>
+  </div>
+  <input id="pay" type="range" min="0" max="100" step="1" value="50" aria-describedby="payHelp">
+  <div class="ticks" aria-hidden="true"><span>2,000</span><span>10,000</span><span>25,000</span><span>60,000</span></div>
+
+  <div class="shares" role="group" aria-label="Share of pay for rent" id="shares"></div>
+  <p class="note" id="payHelp">No official rule says how much of your pay should go on rent. The share is your choice.</p>
+
+  <p class="budget" id="budget"></p>
+
+  <p class="inline-fair" id="inlineFair" hidden>Whole-flat leases are only part of how people live in Dubai: many share a flat, rent a room or live in housing from their employer, and those are mostly not in this register. <a href="#fair">More below</a>.</p>
+  <div class="axis" aria-hidden="true"><span>0</span><span>100k</span><span>200k</span><span>300k</span></div>
+  <div class="rows" id="rows"></div>
+
+  <div class="legend" aria-hidden="true">
+    <span><i style="background:var(--rent-soft)"></i>middle 90% of new leases</span>
+    <span><i style="background:var(--rent-mid)"></i>middle half</span>
+    <span><i style="background:var(--rent);width:4px"></i>middle rent</span>
+    <span><i style="background:var(--budget);width:4px"></i>your rent budget</span>
+    <span>scale: AED a year</span>
+  </div>
+
+  <div class="actions">
+    <button id="copy" type="button">Copy link to these numbers</button>
+    <a href="https://github.com/taza-ae/dubai-rent-and-salary">Data and method</a>
+  </div>
+</section>
+
+<section class="card fair" id="fair">
+  <h2>What these leases leave out</h2>
+  <p>These are registered leases of whole flats. Many people in Dubai live in rooms or bed spaces in a shared flat, in staff housing given by an employer, or with family. Most of those arrangements are not separate leases in this register, so they are not in the figures above. A low share here does not mean a salary cannot pay for a place to live.</p>
+  <p>In the same 12 months the register also held about <span id="camps">15,600</span> contracts for labour-camp accommodation, covering about <span id="rooms">133,000</span> rooms, rented by companies for their staff.</p>
+</section>
+
+<section class="card" id="upfront">
+  <h2>Money on top of the rent</h2>
+  <p>With a rent budget of <b id="upRent">AED 54,000</b> a year:</p>
+  <ul>
+    <li>Housing fee: 5% of the yearly rent, added to the electricity and water bill in twelve parts. About <b id="upFee">AED 225</b> a month. Source: <a href="https://github.com/taza-ae/dubai-home-running-costs">dubai-home-running-costs</a>.</li>
+    <li>Ejari registration of the contract: AED 177.75 online. Source: <a href="https://github.com/taza-ae/dubai-property-rules">dubai-property-rules</a>.</li>
+    <li>Security deposit and agency fee: common, but not set by law; ask before you sign.</li>
+    <li>Electricity, water, cooling and internet: tariffs and a sample month in <a href="https://github.com/taza-ae/dubai-home-running-costs">dubai-home-running-costs</a>.</li>
+  </ul>
+  <p class="note">Many landlords ask for the year's rent in one to four cheques, so the first payment can be a large part of the year.</p>
+</section>
+
+<section class="card">
+  <details>
+    <summary>All figures as a table</summary>
+    <table id="tbl"><thead><tr><th>Home</th><th>New leases</th><th>Lower quarter</th><th>Middle</th><th>Upper quarter</th><th>Middle under other filters</th></tr></thead><tbody></tbody></table>
+    <p class="note">AED a year. New leases of one home, residential flats, contract start 1 December 2025 to 30 November 2026.</p>
+  </details>
+</section>
+
+<footer>
+  <p>Source: Dubai Land Department rent contracts, Dubai open data. Figures by <a href="https://taza.ae/">Taza</a>. This page gives no verdict on whether a salary is good, and it is not financial advice.</p>
+  <p>Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. See rents building by building on <a href="https://taza.ae/">the map</a>, and net yields in <a href="https://taza.ae/research/dubai-net-yields-2026/">our yields study</a>.</p>
+</footer>
+</div>
+
+<script>
+(function(){
+  const SHARES=[20,25,30,33,35,40,50];
+  const fmt=n=>Math.round(n).toLocaleString('en-US');
+  // slider position 0..100 -> pay, finer steps at low pay
+  const P=[[0,2000],[25,7000],[50,15000],[75,30000],[100,60000]];
+  function toPay(x){for(let i=1;i<P.length;i++){if(x<=P[i][0]){const[a,pa]=P[i-1],[b,pb]=P[i];const v=pa+(x-a)/(b-a)*(pb-pa);const st=v<10000?250:500;return Math.round(v/st)*st;}}return 60000;}
+  function toPos(pay){for(let i=1;i<P.length;i++){if(pay<=P[i][1]){const[a,pa]=P[i-1],[b,pb]=P[i];return a+(pay-pa)/(pb-pa)*(b-a);}}return 100;}
+  const q=new URLSearchParams(location.search);
+  let pay=Math.min(60000,Math.max(2000,+q.get('pay')||15000));
+  let share=SHARES.includes(+q.get('share'))?+q.get('share'):30;
+  const el=id=>document.getElementById(id);
+  const slider=el('pay'); slider.value=toPos(pay);
+  const sh=el('shares');
+  SHARES.forEach(s=>{const b=document.createElement('button');b.type='button';b.textContent=(s===33?'⅓':s+'%');b.dataset.s=s;b.setAttribute('aria-label',(s===33?'one third':s+' percent')+' of pay');b.onclick=()=>{share=s;render();};sh.appendChild(b);});
+
+  function shareOf(sz,budget){ // share of new leases at or below budget, from percentiles 5..95
+    const pts=Object.entries(sz.percentiles).map(([p,v])=>[+p,v]).sort((a,b)=>a[0]-b[0]);
+    if(budget<pts[0][1]) return {lo:true};
+    if(budget>=pts[pts.length-1][1]) return {hi:true};
+    for(let i=1;i<pts.length;i++){if(budget<pts[i][1]){const[p0,v0]=pts[i-1],[p1,v1]=pts[i];return {p:p0+(budget-v0)/(v1-v0||1)*(p1-p0)};}}
+  }
+  function sentence(sz,r){
+    const n={studio:'studio',"1br":'one-bedroom',"2br":'two-bedroom',"3br":'three-bedroom'}[sz.key];
+    if(r.lo) return `Fewer than <b>1 in 20</b> new ${n} leases were at or below this budget.`;
+    if(r.hi) return `More than <b>19 in 20</b> new ${n} leases were at or below this budget.`;
+    const p=Math.round(r.p);
+    return `About <b>${p}%</b> of new ${n} leases were at or below this budget.`;
+  }
+  const W=600, MAX=360000;
+  const X=v=>Math.min(W,v/MAX*W);
+  function strip(sz,budget){
+    const pc=sz.percentiles, b=X(budget);
+    const lab=budget>MAX?'> 360k':fmt(budget/1000)+'k';
+    return `<svg class="strip" viewBox="0 0 ${W} 46" preserveAspectRatio="none" role="img" aria-label="${sz.label}: middle rent AED ${fmt(sz.median)}, lower quarter ${fmt(sz.p25)}, upper quarter ${fmt(sz.p75)}; budget AED ${fmt(budget)} a year">
+      ${[100000,200000,300000].map(g=>`<line x1="${X(g)}" x2="${X(g)}" y1="6" y2="38" stroke="var(--line)" stroke-width="1"/>`).join('')}
+      <line x1="0" x2="${W}" y1="22" y2="22" stroke="var(--line)" stroke-width="2"/>
+      <rect x="${X(pc['5'])}" y="13" width="${X(pc['95'])-X(pc['5'])}" height="18" rx="4" fill="var(--rent-soft)"/>
+      <rect x="${X(pc['25'])+1}" y="13" width="${X(pc['75'])-X(pc['25'])-2}" height="18" rx="4" fill="var(--rent-mid)"/>
+      <rect x="${X(sz.median)-2}" y="9" width="4" height="26" rx="2" fill="var(--rent)"/>
+      <rect x="${b-2}" y="3" width="4" height="38" rx="2" fill="var(--budget)" stroke="var(--card)" stroke-width="1.5"/>
+    </svg>`;
+  }
+  let D=null;
+  function render(){
+    if(!D) return;
+    el('payOut').textContent=fmt(pay);
+    [...sh.children].forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===share));
+    const f=share===33?1/3:share/100; const budget=pay*f*12;
+    el('budget').innerHTML=`At ${share===33?'one third':share+'%'} of pay, the rent budget is <b>AED ${fmt(budget)} a year</b> (${fmt(budget/12)} a month).`;
+    el('rows').innerHTML=D.sizes.map(sz=>{
+      const r=shareOf(sz,budget);
+      return `<div class="row"><div class="rowhead"><h3>${sz.label}</h3><span class="med">middle AED ${fmt(sz.median)} a year · needs about ${fmt(Math.round(sz.median/12/f/100)*100)} a month at ${share===33?'⅓':share+'%'}</span></div>
+      <p class="say">${sentence(sz,r)}</p>${strip(sz,budget)}</div>`;
+    }).join('');
+    el('inlineFair').hidden=!(budget<D.sizes[0].p25);
+    el('upRent').textContent='AED '+fmt(budget);
+    el('upFee').textContent='AED '+fmt(budget*0.05/12);
+    const u=new URL(location.href); u.searchParams.set('pay',pay); u.searchParams.set('share',share);
+    history.replaceState(null,'',u);
+  }
+  slider.addEventListener('input',()=>{pay=toPay(+slider.value);render();});
+  el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);el('copy').textContent='Link copied';}catch(e){prompt('Copy this link',location.href);}setTimeout(()=>el('copy').textContent='Copy link to these numbers',1800);};
+  fetch('data.json').then(r=>r.json()).then(d=>{
+    D=d;
+    el('tbl').querySelector('tbody').innerHTML=d.sizes.map(s=>`<tr><td>${s.label}</td><td>${fmt(s.contracts)}</td><td>${fmt(s.p25)}</td><td>${fmt(s.median)}</td><td>${fmt(s.p75)}</td><td>${fmt(s.median_range[0])}–${fmt(s.median_range[1])}</td></tr>`).join('');
+    if(d.context){el('camps').textContent=fmt(d.context.camp_contracts);el('rooms').textContent=fmt(d.context.camp_rooms);}
+    render();
+  });
+})();
+</script>
+</body>
+</html>

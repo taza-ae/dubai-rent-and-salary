@@ -1,0 +1,22 @@
+name: A figure looks wrong or a question about the data
+description: A figure you cannot reproduce, a filter you think is wrong, or a question about the method.
+title: "[data] "
+labels: ["data"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please do not post your contract, salary slip or other personal details here; issues are public.
+  - type: input
+    id: file
+    attributes:
+      label: File and row
+      description: For example data/city_rents.csv, 1br.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you expected and what you found
+    validations:
+      required: true

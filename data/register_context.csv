@@ -1,0 +1,26 @@
+property_type,size,registration,contracts,homes_or_rooms
+Flat,Studio,New,50175,50175
+Flat,Studio,Renew,53489,53489
+Flat,1 bedroom,New,99152,99152
+Flat,1 bedroom,Renew,131438,131438
+Flat,2 bedrooms,New,60859,60859
+Flat,2 bedrooms,Renew,120977,120977
+Flat,3 bedrooms,New,12849,12849
+Flat,3 bedrooms,Renew,24208,24208
+Villa,all,Renew,31701,31982
+Villa,all,New,28554,28711
+Labor Camps,all,New,8134,74195
+Labor Camps,all,Renew,7448,58937
+Studio,all,Renew,3577,3663
+Complex Villas,all,Renew,3363,3364
+Studio,all,New,3144,3458
+Complex Villas,all,New,940,941
+(blank),all,Renew,85,85
+Building,all,Renew,85,85
+Staff Accommodation,all,New,74,196
+Staff Accommodation,all,Renew,71,1180
+(blank),all,New,67,67
+Building,all,New,49,49
+Arabian House,all,Renew,40,40
+Mezzanine,all,Renew,35,35
+Arabian House,all,New,24,24

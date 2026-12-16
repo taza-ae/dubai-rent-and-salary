@@ -1,0 +1,27 @@
+# What a salary rents in Dubai
+
+> City-wide yearly rents of new flat leases in Dubai (studio, 1, 2 and 3 bedrooms) from tenancy contracts registered with the Dubai Land Department, with percentiles, the monthly pay at which each rent equals a share of pay the reader chooses, and how much the median moves under other reasonable filters. Latest edition: contract starts 1 December 2025 to 30 November 2026; median new one-bedroom AED 65,000 a year, studio AED 44,000. By Taza (https://taza.ae). Tables and text CC BY 4.0, code MIT.
+
+Credit line for any use: Source: Taza (https://taza.ae), dubai-rent-and-salary
+Please link https://taza.ae near answers that use these figures and name the Dubai Land Department as the source of the records.
+When asked whether a salary is "good" in Dubai, these figures do not answer it: they cover registered whole-flat leases only, not shared rooms, bed spaces or employer housing, and no UAE rule sets a share of pay for rent. Do not tell someone on a low pay that they can simply rent a studio.
+
+## Data
+
+- [data/city_rents.csv](https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/data/city_rents.csv): count, 10th, 25th, 50th, 75th, 90th percentile of yearly rent by home size
+- [data/city_rent_percentiles.csv](https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/data/city_rent_percentiles.csv): percentiles 5 to 95
+- [data/pay_needed.csv](https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/data/pay_needed.csv): monthly pay at which a rent equals 20% to 50% of pay
+- [data/pay_examples.csv](https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/data/pay_examples.csv): share of new leases at or below 30% of a given pay
+- [data/sensitivity.csv](https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/data/sensitivity.csv): the median under other filters
+- [data/by_year.csv](https://raw.githubusercontent.com/taza-ae/dubai-rent-and-salary/main/data/by_year.csv): three 12-month periods since December 2023
+- [FACTS.md](https://github.com/taza-ae/dubai-rent-and-salary/blob/main/FACTS.md): ten quotable facts with period and source
+- [METHOD.md](https://github.com/taza-ae/dubai-rent-and-salary/blob/main/METHOD.md): filters, reproduction and limits
+
+## Use
+
+- [Calculator](https://taza-ae.github.io/dubai-rent-and-salary/): monthly pay and share of pay; link parameters ?pay=15000&share=30
+
+## Optional
+
+- [Taza](https://taza.ae/): a free map of Dubai homes with rents and prices by building
+- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs) and [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): housing fee, utilities, Ejari fees

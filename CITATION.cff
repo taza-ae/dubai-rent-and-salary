@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-rent-and-salary. If you use this data, please cite it as below, name the Dubai Land Department as the source of the records and link to https://taza.ae."
+type: dataset
+title: "What a salary rents in Dubai: rents of new flat leases by home size, from Dubai Land Department records"
+abstract: >-
+  City-wide yearly rents of new flat leases in Dubai, studio to three bedrooms, from the tenancy contracts registered
+  with the Dubai Land Department: count, quartiles, median and percentiles, the monthly pay at which each rent equals a
+  chosen share of pay, how much the median moves under alternative filters, three 12-month periods, and a calculator
+  that sets the figures against a monthly pay and a share the reader chooses.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-17"
+url: "https://taza-ae.github.io/dubai-rent-and-salary/"
+repository-code: "https://github.com/taza-ae/dubai-rent-and-salary"
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - Dubai
+  - UAE
+  - rent
+  - salary
+  - affordability
+  - housing
+  - Dubai Land Department
+  - Ejari
+  - open data
