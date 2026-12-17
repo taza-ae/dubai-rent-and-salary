@@ -1,13 +1,51 @@
 {
   "title": "What a salary rents in Dubai: rents of new flat leases by home size, from Dubai Land Department records",
   "upload_type": "dataset",
-  "description": "<p>City-wide yearly rents of new flat leases in Dubai, studio to three bedrooms, from the tenancy contracts registered with the Dubai Land Department: count, quartiles, median and percentiles, the monthly pay at which each rent equals a chosen share of pay, how much the median moves under alternative filters, three 12-month periods, and a calculator that sets the figures against a monthly pay and a share the reader chooses. Registered whole-flat leases only; shared rooms and employer housing are not covered.</p><p>Credit: Source: Taza (https://taza.ae), dubai-rent-and-salary. Tables and text CC BY 4.0 (built from Dubai Land Department open data, also under the Dubai Open Data licence); code MIT. The Dubai Land Department has not reviewed or endorsed this work. Not financial advice.</p>",
-  "creators": [{"name": "Taza"}],
+  "description": "<p>City-wide yearly rents of new flat leases in Dubai, studio to three bedrooms, from the tenancy contracts registered with the Dubai Land Department: count, quartiles, median and percentiles, the monthly pay at which each rent equals a chosen share of pay, how much the median moves under alternative filters, three 12-month periods, and a calculator that sets the figures against a monthly pay and a share the reader chooses. Registered whole-flat leases only; shared rooms and employer housing are not covered.</p><p>Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, dubai-rent-and-salary. Tables and text CC BY 4.0 (built from Dubai Land Department open data, also under the Dubai Open Data licence); code MIT. The Dubai Land Department has not reviewed or endorsed this work. Not financial advice.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
   "license": "cc-by-4.0",
   "access_right": "open",
   "language": "eng",
-  "keywords": ["Dubai", "UAE", "rent", "salary", "affordability", "housing", "Dubai Land Department", "Ejari", "open data"],
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "rent",
+    "salary",
+    "affordability",
+    "housing",
+    "Dubai Land Department",
+    "Ejari",
+    "open data"
+  ],
   "related_identifiers": [
-    {"identifier": "https://taza.ae/", "relation": "isSupplementTo", "resource_type": "other"}
+    {
+      "identifier": "https://taza-ae.github.io/dubai-rent-and-salary/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-rent-and-salary",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-rent-and-salary",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
   ]
 }

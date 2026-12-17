@@ -202,8 +202,8 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
 
 ## Also on
 
-Hugging Face and Kaggle editions are prepared in [`.github/editions/`](.github/editions/) and will be linked here when
-they are published.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-and-salary) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-rent-and-salary)
 
 ## More open data from Taza
 
