@@ -1,0 +1,100 @@
+{
+ "city_rents.csv": {
+  "description": "Yearly rent of new one-home residential flat leases in Dubai by size (studio to 3 bedrooms): count, 10th and 90th percentiles, quarters and middle, for contracts starting in the latest 12 months.",
+  "columns": {
+   "size": "Home size from the register's label",
+   "contracts": "Number of new one-home flat leases counted",
+   "p10_aed_year": "10th percentile of the yearly rent",
+   "p25_aed_year": "Lower quarter (25th percentile)",
+   "median_aed_year": "Middle (50th percentile)",
+   "p75_aed_year": "Upper quarter (75th percentile)",
+   "p90_aed_year": "90th percentile",
+   "median_aed_month": "Middle yearly rent ÷ 12",
+   "period_start": "Contract start dates counted, inclusive",
+   "period_end": "Contract start dates counted, inclusive"
+  }
+ },
+ "city_rent_percentiles.csv": {
+  "description": "Yearly rent at every 5th percentile (5 to 95) by home size, city-wide; the calculator reads these.",
+  "columns": {
+   "size": "Home size",
+   "percentile": "5 to 95 in steps of 5",
+   "aed_year": "Yearly rent at that percentile"
+  }
+ },
+ "pay_needed.csv": {
+  "description": "Monthly pay at which the lower-quarter, middle and upper-quarter rents equal a chosen share of pay (20% to 50%). Shares are examples, not a rule.",
+  "columns": {
+   "size": "Home size",
+   "share_of_pay": "Share of monthly pay spent on rent (0.333 is one third)",
+   "monthly_pay_for_p25_aed": "Monthly pay at which the lower-quarter rent equals that share",
+   "monthly_pay_for_median_aed": "Same for the middle rent",
+   "monthly_pay_for_p75_aed": "Same for the upper-quarter rent"
+  }
+ },
+ "pay_examples.csv": {
+  "description": "For monthly pays from AED 5,000 to 30,000 at 30% of pay: the rent budget and the percent of new leases at or below it, by size.",
+  "columns": {
+   "monthly_pay_aed": "A monthly pay",
+   "share_of_pay": "0.3, an example share, not a rule",
+   "rent_budget_aed_year": "Pay × share × 12",
+   "size": "Home size",
+   "pct_new_leases_at_or_below": "Percent of the counted leases with a yearly rent at or below the budget"
+  }
+ },
+ "sensitivity.csv": {
+  "description": "How the middle rent moves under other fair ways of selecting contracts, by half of the period, for renewals, and under two known mistakes.",
+  "columns": {
+   "variant": "Short name of a way of selecting contracts",
+   "kind": "`reasonable` (a fair alternative), `period` (half of the period), `other question` (renewals), `trap` (a known mistake)",
+   "description": "The selection in words",
+   "size": "Home size",
+   "contracts": "Contracts counted",
+   "median_aed_year": "Middle yearly rent",
+   "change_vs_base_pct": "Difference from the published middle, in percent"
+  }
+ },
+ "by_year.csv": {
+  "description": "Lower quarter, middle and upper quarter of new flat lease rents in three 12-month windows, by size.",
+  "columns": {
+   "period_start": "A 12-month window of contract start dates",
+   "period_end": "A 12-month window of contract start dates",
+   "size": "Home size",
+   "contracts": "New one-home flat leases counted",
+   "p25_aed_year": "Lower quarter, middle, upper quarter",
+   "median_aed_year": "Lower quarter, middle, upper quarter",
+   "p75_aed_year": "Lower quarter, middle, upper quarter"
+  }
+ },
+ "register_context.csv": {
+  "description": "Other residential property types in the register in the same period (labour camps, staff housing and more) with contracts and units or rooms covered: what the flat figures leave out.",
+  "columns": {
+   "property_type": "The register's residential property type",
+   "size": "Size label for flats; `all` for other types",
+   "registration": "`New` or `Renew`",
+   "contracts": "Contracts starting in the period (other types: counted on their first line; types with fewer than 20 contracts left out)",
+   "homes_or_rooms": "For flats, equal to contracts (one home each); for other types, the sum of the register's `no_of_prop`, the number of units or rooms the contracts cover"
+  }
+ },
+ "LICENSE.md": {
+  "description": "Licence: data CC BY 4.0 with the Dubai open data terms of the source records; code MIT"
+ },
+ "METHOD.md": {
+  "description": "How the contracts were selected and counted, the register traps checked, and how the figures were checked"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every file and column explained"
+ },
+ "FACTS.md": {
+  "description": "Short facts with their figures"
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset"
+ },
+ "NOTICE": {
+  "description": "Source and credit notice"
+ }
+}

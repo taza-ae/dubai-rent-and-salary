@@ -3,28 +3,85 @@
   "github": "taza-ae/dubai-rent-and-salary",
   "doi": null,
   "title": "Dubai Rents of New Flat Leases and Pay Needed",
-  "subtitle": "Yearly rent of new flat leases in Dubai by home size, from Dubai Land Department records",
+  "subtitle": "Yearly rents of new flat leases by size, from Dubai Land Department records",
   "pretty_name": "What a salary rents in Dubai",
   "licence": {
-    "hf": {"license": "cc-by-4.0"},
+    "hf": {
+      "license": "cc-by-4.0"
+    },
     "kaggle": "CC-BY-4.0",
     "kaggle_fallback": "other"
   },
-  "files": ["data/*.csv", "LICENSE.md", "METHOD.md", "DATA-DICTIONARY.md", "FACTS.md", "CHANGELOG.md", "CITATION.cff"],
-  "hf_images": ["img/rents-light.svg"],
+  "files": [
+    "data/*.csv",
+    "LICENSE.md",
+    "METHOD.md",
+    "DATA-DICTIONARY.md",
+    "FACTS.md",
+    "CHANGELOG.md",
+    "CITATION.cff"
+  ],
+  "hf_images": [
+    "img/rents-light.svg"
+  ],
   "cover": ".github/social-preview.jpg",
-  "hf_tags": ["dubai", "uae", "real-estate", "rent", "housing", "affordability", "open-data", "tabular", "dubai-land-department"],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "real-estate",
+    "rent",
+    "housing",
+    "affordability",
+    "open-data",
+    "tabular",
+    "dubai-land-department"
+  ],
   "hf_size": "n<1K",
   "hf_configs": [
-    {"config_name": "city_rents", "data_files": "data/city_rents.csv", "default": true},
-    {"config_name": "percentiles", "data_files": "data/city_rent_percentiles.csv"},
-    {"config_name": "pay_needed", "data_files": "data/pay_needed.csv"},
-    {"config_name": "pay_examples", "data_files": "data/pay_examples.csv"},
-    {"config_name": "sensitivity", "data_files": "data/sensitivity.csv"},
-    {"config_name": "by_year", "data_files": "data/by_year.csv"},
-    {"config_name": "register_context", "data_files": "data/register_context.csv"}
+    {
+      "config_name": "city_rents",
+      "data_files": "data/city_rents.csv",
+      "default": true
+    },
+    {
+      "config_name": "percentiles",
+      "data_files": "data/city_rent_percentiles.csv"
+    },
+    {
+      "config_name": "pay_needed",
+      "data_files": "data/pay_needed.csv"
+    },
+    {
+      "config_name": "pay_examples",
+      "data_files": "data/pay_examples.csv"
+    },
+    {
+      "config_name": "sensitivity",
+      "data_files": "data/sensitivity.csv"
+    },
+    {
+      "config_name": "by_year",
+      "data_files": "data/by_year.csv"
+    },
+    {
+      "config_name": "register_context",
+      "data_files": "data/register_context.csv"
+    }
   ],
-  "kaggle_keywords": ["real estate", "housing", "economics", "tabular", "asia"],
+  "kaggle_keywords": [
+    "real estate",
+    "housing",
+    "economics",
+    "tabular",
+    "asia"
+  ],
   "notebook_title": "Dubai rents and pay: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-rent-and-salary"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-rent-and-salary",
+  "notebook_tags": [
+    "housing",
+    "economics",
+    "asia",
+    "beginner",
+    "pandas"
+  ]
 }

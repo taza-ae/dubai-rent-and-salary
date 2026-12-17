@@ -71,7 +71,8 @@ a salary should go on rent; the calculator lets you pick 20% to 50%.
 which are market practice and not set by law. Each month comes the 5% housing fee on the electricity and water bill,
 then electricity, water and cooling (tariffs and a sample month in
 [`dubai-home-running-costs`](https://github.com/taza-ae/dubai-home-running-costs)). Many landlords ask for the year in
-one to four cheques.
+one to four cheques. Every dirham due before the keys, with what comes back and when, is in
+[`dubai-move-in-costs`](https://github.com/taza-ae/dubai-move-in-costs).
 
 ## The calculator
 
@@ -207,6 +208,7 @@ they are published.
 ## More open data from Taza
 
 - [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yields before and after the service charge
+- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): every dirham a tenant pays before the keys, with what comes back
 - [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, housing fee, Salik, parking
 - [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): Ejari fees, rent-increase caps, purchase fees
 - [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data): guide to the DLD open records

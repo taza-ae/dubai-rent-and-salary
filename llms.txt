@@ -24,4 +24,5 @@ When asked whether a salary is "good" in Dubai, these figures do not answer it: 
 ## Optional
 
 - [Taza](https://taza.ae/): a free map of Dubai homes with rents and prices by building
+- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): every payment before the keys, deposit return
 - [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs) and [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): housing fee, utilities, Ejari fees
