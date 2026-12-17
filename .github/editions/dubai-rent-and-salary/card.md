@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://taza-ae.github.io/dubai-rent-and-salary/"><img src="img/cover.webp" alt="What a salary rents in Dubai: registered rents of new flat leases by size, set against the pay and the share you choose. Open data by Taza, taza.ae." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # What a salary rents in Dubai
@@ -11,6 +13,7 @@ tools about the city.
 
 **[Calculator](https://taza-ae.github.io/dubai-rent-and-salary/)** · **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-rent-and-salary)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-rent-and-salary)<!--/kaggle-->
 
 ## This edition
@@ -42,3 +45,17 @@ Columns: `DATA-DICTIONARY.md`. Method and limits: `METHOD.md`. Ten quotable fact
 
 Source: Taza (https://taza.ae), dubai-rent-and-salary. Records: Dubai Land Department open data. Tables CC BY 4.0, also
 under the Dubai Open Data licence. The Dubai Land Department has not reviewed or endorsed this work. Not financial advice.
+
+To cite: Taza, "What a salary rents in Dubai: rents of new flat leases by home size, from Dubai Land Department records",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_rent_and_salary,
+  author       = {{Taza}},
+  title        = {What a salary rents in Dubai: rents of new flat leases by home size, from Dubai Land Department records},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-rent-and-salary}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-rent-and-salary}
+}
+```
