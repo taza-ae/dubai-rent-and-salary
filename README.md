@@ -4,6 +4,8 @@
 
 # What a salary rents in Dubai
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319335.svg)](https://doi.org/10.5281/zenodo.25319335)
+
 City figures for the yearly rent of new flat leases in Dubai, studio to three bedrooms, from the contracts registered
 with the Dubai Land Department (DLD), and a one-slider calculator that sets them against a monthly pay and a share of
 pay that you choose.
@@ -202,6 +204,7 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25319335) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-rent-and-salary) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-rent-and-salary)
 
@@ -220,7 +223,7 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
 ## How to cite
 
 > Taza, "What a salary rents in Dubai: rents of new flat leases, 12 months to 30 November 2026", December 2026,
-> https://github.com/taza-ae/dubai-rent-and-salary. Source of the records: Dubai Land Department open data.
+> https://github.com/taza-ae/dubai-rent-and-salary, https://doi.org/10.5281/zenodo.25319335. Source of the records: Dubai Land Department open data.
 
 ```bibtex
 @misc{taza_dubai_rent_and_salary,
@@ -229,6 +232,7 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-rent-and-salary}},
+  doi          = {10.5281/zenodo.25319335},
   note         = {Source of the records: Dubai Land Department open data}
 }
 ```
