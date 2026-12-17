@@ -207,12 +207,15 @@ they are published.
 
 ## More open data from Taza
 
-- [dubai-net-rental-yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yields before and after the service charge
-- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): every dirham a tenant pays before the keys, with what comes back
-- [dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, housing fee, Salik, parking
-- [dubai-property-rules](https://github.com/taza-ae/dubai-property-rules): Ejari fees, rent-increase caps, purchase fees
-- [dubai-open-property-data](https://github.com/taza-ae/dubai-open-property-data): guide to the DLD open records
-- The full library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
+  comes back and when, with a calculator
+- [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
+  sewerage fees, Salik and parking as data, with Python and JavaScript libraries
+- [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
+  the same apartment buildings, city lines from every base year
+- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
+  in English and Arabic words, for Python and JavaScript
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 ## How to cite
 
