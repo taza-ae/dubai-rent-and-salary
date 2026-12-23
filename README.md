@@ -87,9 +87,9 @@ link keeps your numbers (for example `?pay=12000&share=35`), so it can be shared
 
 City figures hide large differences between areas. Of the DLD areas with 30 or more new one-bedroom leases in the
 period, the middle one-bedroom fitted 30% of AED 15,000 in about a third, most of them in the older districts and industrial zones of the city.
-[International City](https://taza.ae/dubai/international-city/) was within it;
-[Dubai Silicon Oasis](https://taza.ae/dubai/dubai-silicon-oasis/), [Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/),
-[Business Bay](https://taza.ae/dubai/business-bay/) and [Dubai Marina](https://taza.ae/dubai/dubai-marina/) were not.
+[International City](https://taza.ae/dubai/international-city/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme) was within it;
+[Dubai Silicon Oasis](https://taza.ae/dubai/dubai-silicon-oasis/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme), [Jumeirah Village Circle](https://taza.ae/dubai/jumeirah-village-circle/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme),
+[Business Bay](https://taza.ae/dubai/business-bay/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme) and [Dubai Marina](https://taza.ae/dubai/dubai-marina/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme) were not.
 Each link opens the area's page on taza.ae with its rents. Area tables are not part of this repository.
 
 ## How much the middle moves
@@ -191,7 +191,7 @@ the middle (median) was AED 65,000 a year; half of the new leases were between A
 **Why new leases and not all contracts?** A newcomer signs a new lease. Renewals are cheaper because rent increases at
 renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://github.com/taza-ae/dubai-property-rules)).
 
-**Where can I see rents for one building or area?** On [taza.ae](https://taza.ae/), the free map of Dubai homes.
+**Where can I see rents for one building or area?** On [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme), the free map of Dubai homes.
 
 ## ملخص بالعربية
 
@@ -218,7 +218,7 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
   the same apartment buildings, city lines from every base year
 - [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
   in English and Arabic words, for Python and JavaScript
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 ## How to cite
 
@@ -256,4 +256,4 @@ The Dubai Land Department has not reviewed or endorsed these figures. This is in
 financial advice.
 
 About Taza: Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the
-city. [taza.ae](https://taza.ae/)
+city. [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme)
