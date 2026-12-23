@@ -34,7 +34,7 @@ example.
 | `data/city_rents.csv` | {{ROWS:data/city_rents.csv}} | A home size: contracts and percentiles of yearly rent |
 | `data/city_rent_percentiles.csv` | {{ROWS:data/city_rent_percentiles.csv}} | A home size and a percentile from 5 to 95 |
 | `data/pay_needed.csv` | {{ROWS:data/pay_needed.csv}} | A home size and a share of pay: monthly pay needed |
-| `data/pay_examples.csv` | {{ROWS:data/pay_examples.csv}} | A monthly pay and size: share of new leases within 30% of it |
+| `data/pay_examples.csv` | {{ROWS:data/pay_examples.csv}} | A monthly pay and size: share of new leases at or below 30% of that pay |
 | `data/sensitivity.csv` | {{ROWS:data/sensitivity.csv}} | A way of selecting contracts and a size: the median |
 | `data/by_year.csv` | {{ROWS:data/by_year.csv}} | A 12-month period and a size |
 | `data/register_context.csv` | {{ROWS:data/register_context.csv}} | Other residential contracts in the period, by type |
