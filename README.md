@@ -222,13 +222,13 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
 
 ## How to cite
 
-> Taza, "What a salary rents in Dubai: rents of new flat leases, 12 months to 30 November 2026", December 2026,
+> Taza, "What a salary rents in Dubai: rents of new flat leases by home size, from Dubai Land Department records", December 2026,
 > https://github.com/taza-ae/dubai-rent-and-salary, https://doi.org/10.5281/zenodo.25319335. Source of the records: Dubai Land Department open data.
 
 ```bibtex
 @misc{taza_dubai_rent_and_salary,
   author       = {{Taza}},
-  title        = {What a salary rents in Dubai: rents of new flat leases, 12 months to 30 November 2026},
+  title        = {What a salary rents in Dubai: rents of new flat leases by home size, from Dubai Land Department records},
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-rent-and-salary}},
