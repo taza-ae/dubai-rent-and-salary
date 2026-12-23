@@ -1,5 +1,5 @@
 <!--hf-->
-<p align="center"><a href="https://taza-ae.github.io/dubai-rent-and-salary/"><img src="img/cover.webp" alt="What a salary rents in Dubai: registered rents of new flat leases by size, set against the pay and the share you choose. Open data by Taza, taza.ae." width="100%"></a></p>
+<p align="center"><a href="https://taza-ae.github.io/dubai-rent-and-salary/"><img src="img/cover.png" alt="What a salary rents in Dubai: registered rents of new flat leases by size, set against the pay and the share you choose. Open data by Taza, taza.ae." width="100%"></a></p>
 
 [![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
