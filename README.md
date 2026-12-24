@@ -214,8 +214,8 @@ renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://gi
   comes back and when, with a calculator
 - [Dubai home running costs](https://github.com/taza-ae/dubai-home-running-costs): DEWA tariffs, the housing and
   sewerage fees, Salik and parking as data, with Python and JavaScript libraries
-- [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
-  the same apartment buildings, city lines from every base year
+- [Dubai school fees](https://github.com/taza-ae/dubai-school-fees): what a year of private school costs by
+  curriculum, inspection rating and grade, from the regulator's open data
 - [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
   in English and Arabic words, for Python and JavaScript
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
