@@ -191,7 +191,7 @@ the middle (median) was AED 65,000 a year; half of the new leases were between A
 **Why new leases and not all contracts?** A newcomer signs a new lease. Renewals are cheaper because rent increases at
 renewal are capped by Decree 43 of 2013 (see [`dubai-property-rules`](https://github.com/taza-ae/dubai-property-rules)).
 
-**Where can I see rents for one building or area?** On [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme), the free map of Dubai homes.
+**Where can I see rents for one building or area?** On [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-rent-and-salary&utm_content=readme), the best map of Dubai property, open and free.
 
 ## ملخص بالعربية
 
