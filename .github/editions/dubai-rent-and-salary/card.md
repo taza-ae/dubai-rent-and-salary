@@ -8,8 +8,7 @@
 
 City-wide yearly rents of new flat leases in Dubai, studio to three bedrooms, from the tenancy contracts registered
 with the Dubai Land Department (DLD), with the monthly pay at which each rent equals a share of pay you choose.
-Made by [Taza](https://taza.ae/), a Dubai company that makes a free map of Dubai homes and publishes open data and
-tools about the city.
+Made by [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 **[Calculator](https://taza-ae.github.io/dubai-rent-and-salary/)** · **[Map of Dubai homes](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) ·
@@ -40,6 +39,12 @@ example.
 | `data/register_context.csv` | {{ROWS:data/register_context.csv}} | Other residential contracts in the period, by type |
 
 Columns: `DATA-DICTIONARY.md`. Method and limits: `METHOD.md`. Ten quotable facts: `FACTS.md`.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
 
 ## Credit
 
